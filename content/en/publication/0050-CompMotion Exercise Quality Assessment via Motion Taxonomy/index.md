@@ -10,6 +10,9 @@ publishDate: '2026-12-02T00:00:00+09:00'
 publication_types: ['paper-csai']
 publication: 'Forty-First AAAI Conference on Artificial Intelligence'
 publication_short: 'AAAI 2027'
+reference_with_abbreviation: true
+badges: ['Top', 'BK/CS']
+detail_badge_kind: 'conference'
 publication_status: 'Accepted'
 research_fields: ["ai", "healthcare", "physical-ai"]
 research_question: 'What can a video tell us about the quality of a rehabilitation exercise?'

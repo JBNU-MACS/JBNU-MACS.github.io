@@ -18,8 +18,11 @@
         </div>
 
         <p class="macs-pub-reference">
-          {{ partial "content/publication_reference" (dict "item" $p) }}{{ if ne $pubYear "" }}, {{ $pubYear }}.{{ end }}
+          {{ partial "content/publication_reference" (dict "item" $p "year" $pubYear) }}
         </p>
+        {{ with $p.Params.detail_badge_kind }}
+          {{ partial "content/publication_badges" (dict "item" $p "kind" .) }}
+        {{ end }}
         {{ partial "content/publication_field_links" $p }}
       </div>
 

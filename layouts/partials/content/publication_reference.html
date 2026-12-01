@@ -1,7 +1,11 @@
 {{- $p := .item -}}
 {{- with $p.Params.publication -}}<i>{{ . }}</i>{{- end -}}
+{{- if $p.Params.reference_with_abbreviation }} ({{ $p.Params.publication_short }})
+{{- else -}}
 {{- with $p.Params.volume -}}, Vol. {{ . }}{{- end -}}
 {{- with $p.Params.issue -}}, {{ if hasPrefix (printf "%v" .) "Part " }}{{ . }}{{ else }}No. {{ . }}{{ end }}{{- end -}}
 {{- with $p.Params.article_number -}}, Art. {{ . }}{{- end -}}
 {{- with $p.Params.pages -}}, pp. {{ . }}{{- end -}}
 {{- with $p.Params.publication_status -}}{{ if ne . "Published" }} <span> · {{ . }}</span>{{ end }}{{- end -}}
+{{- with .year -}}, {{ . }}.{{- end -}}
+{{- end -}}

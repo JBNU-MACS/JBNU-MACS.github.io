@@ -9,6 +9,7 @@
 {{- range $idx, $a := $authors -}}
   {{- $resolved := partial "content/resolve_author_profile" (dict "name" $a) -}}
   {{- $display := index $resolved "display" -}}
+  {{- if $item.Params.use_paper_author_names -}}{{- $display = $a -}}{{- end -}}
   {{- $url := index $resolved "url" -}}
   {{- $out := $display -}}
   {{- $profile := index $resolved "page" -}}

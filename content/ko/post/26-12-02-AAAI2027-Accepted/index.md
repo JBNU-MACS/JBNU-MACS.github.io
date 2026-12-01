@@ -1,5 +1,5 @@
 ---
-title: '재활 운동 평가 모델 CompMotion, AAAI 2027 채택'
+title: '재활 운동 평가 모델 (배재훈 학생) CompMotion, AAAI 2027 채택'
 date: '2026-12-02T00:00:00+09:00'
 summary: '배재훈, 강동준, 이경수의 재활 운동 영상 분석 연구가 제41회 AAAI 인공지능 학술대회에 채택되었습니다.'
 share: false

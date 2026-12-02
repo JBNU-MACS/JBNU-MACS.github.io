@@ -1,5 +1,5 @@
 ---
-title: Undergraduate Research Assistant Recruitment (Fall 2026)
+title: "[Applications Closed] Undergraduate Research Assistant Recruitment (Fall 2026)"
 date: 2026-04-25
 ---
 

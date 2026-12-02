@@ -1,5 +1,5 @@
 ---
-title: Graduate Student Recruitment (Fall 2026)
+title: "[Applications Closed] Graduate Student Recruitment (Fall 2026)"
 date: 2026-04-25
 ---
 

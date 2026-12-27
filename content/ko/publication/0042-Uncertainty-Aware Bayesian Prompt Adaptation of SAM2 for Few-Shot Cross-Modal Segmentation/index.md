@@ -38,10 +38,10 @@ featured: true
 
 url_project: ''
 url_source: https://www.sciencedirect.com/science/article/pii/S0957417426021354
-publication_status: Published online
+publication_status: Published
 publication_date: '2026-12-15'
 publisher: Elsevier BV
-metadata_checked: '2026-10-16'
+metadata_checked: '2026-12-27'
 metadata_source: https://api.crossref.org/works/10.1016/j.eswa.2026.133226
 volume: '331'
 issue: Part B

@@ -19,9 +19,10 @@ publication_types:
 
 publication: IEEE Signal Processing Letters
 publication_short: IEEE SPL
-publication_status: Early Access
+publication_status: Published
 publisher: Institute of Electrical and Electronics Engineers (IEEE)
-pages: 1–5
+volume: '33'
+pages: 4246–4250
 issn: 1070-9908
 eissn: 1558-2361
 journal_type: SCI(E)
@@ -38,9 +39,9 @@ research_question: "뇌파와 시선 정보를 함께 보면 무엇을 알 수 �
 research_overview: "뇌파와 시선 데이터를 결합해 로봇 보조 수술 수행 능력을 예측합니다. 개인별 신호 차이에 적응하면서 원시 데이터를 각 클라이언트에 유지하는 연합학습을 연구합니다."
 
 abstract: >-
-  FedAlign-RAS predicts performance in robot-assisted surgery by combining EEG recordings with eye-gaze measurements in a personalized federated model. Shared encoders learn common representations, while small modules maintained by each client align spectral and temporal characteristics to address differences between individuals and between modalities. Evaluation uses a PhysioNet surgical-performance dataset, with additional pretraining on public recordings from consumer EEG and eye-tracking devices. The reported comparisons favor this personalized approach over centralized training, independent local models, and conventional federated learning, while retaining the original signals at each client.
+  FedAlign-RAS는 뇌파(EEG)와 시선 신호를 결합해 로봇 보조 수술의 수행 점수를 예측하는 개인화 연합학습 모델입니다. 공유 인코더로 두 신호의 특징을 추출한 뒤, 각 클라이언트에서 뇌파 특징을 보정하고 뇌파를 기준으로 시선 특징의 시간 차이를 조정한 후 결합합니다. 원시 신호와 정렬 모듈의 매개변수는 각 클라이언트에 보관합니다. 참가자 25명의 PhysioNet 데이터로 다섯 차례 평가한 결과, 평균절대오차(MAE)는 FedAvg의 5.60에서 4.60으로, 평균제곱근오차(RMSE)는 7.30에서 6.10으로 줄었습니다.
 
-summary: ___SCI(E); IF=3.6, 39.1% (Q2), JCR 2025___ <br> _IEEE Signal Processing Letters, pp. 1–5 (Early Access)_
+summary: ___SCI(E); IF=3.6, 39.1% (Q2), JCR 2025___ <br> _IEEE Signal Processing Letters, Vol. 33, pp. 4246–4250_
 
 tags: ['AI', 'federated learning', 'multimodal learning', 'personalization', 'EEG', 'eye tracking', 'surgical skill assessment']
 featured: true
@@ -48,16 +49,18 @@ featured: true
 url_source: 'https://ieeexplore.ieee.org/document/11735077'
 url_code: ''
 url_project: ''
-publication_date: '2026-10-13'
-metadata_checked: '2026-10-16'
+published_online: '2026-10-13'
+metadata_checked: '2026-12-27'
 metadata_source: https://api.crossref.org/works/10.1109/LSP.2026.3743024
 ---
 
-### 연구 개요
+### 모델 구성
 
-EEG와 시선 정보를 결합해 로봇 보조 수술 수행 능력을 예측하는 개인화 연합학습 프레임워크 <strong>FedAlign-RAS</strong>를 제안합니다. 공통 인코더와 클라이언트별 스펙트럼·시간 정렬 모듈을 결합하여 개인 간 신호 차이와 모달리티 간 불일치를 다룹니다. 원시 EEG 및 시선 데이터를 각 클라이언트에 유지하면서 중앙집중식 학습, 개별 로컬 모델, 일반적인 연합학습 방법보다 향상된 예측 성능을 보고했습니다.
+[FedAlign-RAS 개념도. 각 클라이언트에서 뇌파와 시선 특징을 정렬한 뒤 결합합니다. 서버는 공유 인코더와 예측 모듈의 매개변수를 집계합니다.](featured.png)
 
-2026년 10월 13일 <em>IEEE Signal Processing Letters</em>에 Early Access로 공개되었습니다.
+### 게재 정보
+
+2026년 10월 13일 온라인으로 공개되었으며, 10월 28일자 최종판이 *IEEE Signal Processing Letters* 제33권 4246–4250쪽에 실렸습니다.
 
 [IEEE Xplore에서 논문 보기](https://ieeexplore.ieee.org/document/11735077)
 

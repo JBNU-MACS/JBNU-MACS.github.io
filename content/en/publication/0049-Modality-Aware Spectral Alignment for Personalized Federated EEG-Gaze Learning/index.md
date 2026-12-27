@@ -19,9 +19,10 @@ publication_types:
 
 publication: IEEE Signal Processing Letters
 publication_short: IEEE SPL
-publication_status: Early Access
+publication_status: Published
 publisher: Institute of Electrical and Electronics Engineers (IEEE)
-pages: 1–5
+volume: '33'
+pages: 4246–4250
 issn: 1070-9908
 eissn: 1558-2361
 journal_type: SCI(E)
@@ -38,9 +39,9 @@ research_question: "What can EEG and eye-gaze signals tell us together?"
 research_overview: "This work combines EEG and gaze for surgical performance prediction. Personalized federated learning handles individual differences while retaining raw signals at each client."
 
 abstract: >-
-  FedAlign-RAS predicts performance in robot-assisted surgery by combining EEG recordings with eye-gaze measurements in a personalized federated model. Shared encoders learn common representations, while small modules maintained by each client align spectral and temporal characteristics to address differences between individuals and between modalities. Evaluation uses a PhysioNet surgical-performance dataset, with additional pretraining on public recordings from consumer EEG and eye-tracking devices. The reported comparisons favor this personalized approach over centralized training, independent local models, and conventional federated learning, while retaining the original signals at each client.
+  FedAlign-RAS combines EEG and eye-gaze signals to predict performance in robot-assisted surgery. Shared encoders process both signals, while each client recalibrates its EEG features and adjusts the timing of gaze features relative to EEG before fusion. The raw recordings and alignment parameters stay with each client. On a PhysioNet benchmark with 25 participants, the model achieved a mean absolute error of 4.60 and a root mean square error of 6.10 across five runs, compared with 5.60 and 7.30 for FedAvg.
 
-summary: ___SCI(E); IF=3.6, 39.1% (Q2), JCR 2025___ <br> _IEEE Signal Processing Letters, pp. 1–5 (Early Access)_
+summary: ___SCI(E); IF=3.6, 39.1% (Q2), JCR 2025___ <br> _IEEE Signal Processing Letters, Vol. 33, pp. 4246–4250_
 
 tags: ['AI', 'federated learning', 'multimodal learning', 'personalization', 'EEG', 'eye tracking', 'surgical skill assessment']
 featured: true
@@ -48,16 +49,18 @@ featured: true
 url_source: 'https://ieeexplore.ieee.org/document/11735077'
 url_code: ''
 url_project: ''
-publication_date: '2026-10-13'
-metadata_checked: '2026-10-16'
+published_online: '2026-10-13'
+metadata_checked: '2026-12-27'
 metadata_source: https://api.crossref.org/works/10.1109/LSP.2026.3743024
 ---
 
+### Framework Overview
+
+[FedAlign-RAS schematic. Each client aligns EEG and gaze features before fusion. The server aggregates the shared encoders and prediction head.](featured.png)
+
 ### Publication Details
 
-Published online on October 13, 2026, in *IEEE Signal Processing Letters* as an Early Access article, pages 1–5.
-
-The research overview above summarizes the publisher's abstract.
+Published online on October 13, 2026, in *IEEE Signal Processing Letters*, volume 33, pages 4246–4250. The final version is dated October 28, 2026.
 
 [View the article on IEEE Xplore](https://ieeexplore.ieee.org/document/11735077)
 

@@ -32,6 +32,10 @@
       <label class="publications-year-filter"><span>{{ if $ko }}연도{{ else }}Year{{ end }}</span><select data-publication-year-select><option value="all">{{ if $ko }}전체 연도{{ else }}All years{{ end }}</option>{{ range $items.GroupByDate "2006" }}<option value="{{ .Key }}">{{ .Key }}</option>{{ end }}</select></label>
       <button class="publications-reset" type="button" data-publication-reset>{{ if $ko }}필터 초기화{{ else }}Reset filters{{ end }}</button>
     </div>
+    <p class="publication-author-legend">
+      <span>† {{ if $ko }}공동 1저자{{ else }}Co-first author{{ end }}</span>
+      <span>* {{ if $ko }}교신저자{{ else }}Corresponding author{{ end }}</span>
+    </p>
   </div>
   <p class="publications-empty" data-publication-empty role="status" hidden>{{ if $ko }}선택한 분야·연도·유형에 해당하는 논문이 없습니다.{{ else }}No publications match the selected field, year and type.{{ end }}</p>
   {{ range $items.GroupByDate "2006" }}
@@ -47,7 +51,7 @@
               <header class="publications-category-head">
                 <div>
                   <h3 id="publications-{{ $year }}-{{ .kind }}">{{ .title }}</h3>
-                  <p>{{ .description }}{{ if eq .kind "journal" }} · <span class="publication-author-legend">* {{ if $ko }}교신저자{{ else }}Corresponding author{{ end }}</span>{{ end }}</p>
+                  <p>{{ .description }}</p>
                 </div>
                 <span class="publications-category-count">{{ len $entries }}{{ if $ko }}편{{ else }} {{ if eq (len $entries) 1 }}paper{{ else }}papers{{ end }}{{ end }}</span>
               </header>

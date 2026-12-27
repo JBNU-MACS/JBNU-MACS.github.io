@@ -1,7 +1,7 @@
 {{- $item := .item -}}
 {{- $link := .link | default false -}}
 {{- $showNotes := .showNotes | default false -}}
-{{- $showCorresponding := or $showNotes .showCorresponding -}}
+{{- $coFirstLabel := cond (eq $item.Lang "ko") "공동 1저자" "Co-first author" -}}
 {{- $correspondingLabel := cond (eq $item.Lang "ko") "교신저자" "Corresponding author" -}}
 {{- $period := .period | default false -}}
 {{- $authors := $item.Params.authors | default (slice) -}}
@@ -24,9 +24,11 @@
     {{- $out | safeHTML -}}
   {{- end -}}
 
-  {{- if and $showCorresponding (lt $idx (len $notes)) -}}
+  {{- if and $showNotes (lt $idx (len $notes)) -}}
     {{- $note := lower (index $notes $idx) -}}
-    {{- if and $showNotes (in $note "equal contribution") -}}<sup title="Equal contribution">†</sup>{{- end -}}
+    {{- if in $note "equal contribution" -}}
+      <sup class="publication-co-first-author" title="{{ $coFirstLabel }}"><span aria-hidden="true">†</span><span class="sr-only"> {{ $coFirstLabel }}</span></sup>
+    {{- end -}}
     {{- if in $note "corresponding author" -}}
       <sup class="publication-corresponding-author" title="{{ $correspondingLabel }}"><span aria-hidden="true">*</span><span class="sr-only"> {{ $correspondingLabel }}</span></sup>
     {{- end -}}

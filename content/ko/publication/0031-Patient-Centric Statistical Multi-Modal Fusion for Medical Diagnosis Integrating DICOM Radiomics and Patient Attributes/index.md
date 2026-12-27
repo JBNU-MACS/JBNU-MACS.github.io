@@ -17,7 +17,7 @@ author_notes:
 
 # date format: '2013-07-01T00:00:00Z'
 date: '2025-10-19'
-doi: ''
+doi: https://doi.org/10.1109/ICCVW69036.2025.00238
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2025-10-19'
@@ -34,6 +34,9 @@ badges:
 # Publication name and optional abbreviated publication name.
 publication: IEEE/CVF International Conference on Computer Vision Workshops (Vision-Based AI for Digital Health)
 publication_short: ICCVW2025, VADH25
+pages: 2273–2284
+metadata_checked: '2026-12-27'
+metadata_source: https://ieeexplore.ieee.org/document/11374650/
 
 abstract: Deep learning has led to substantial progress in medical image analysis, particularly for disease classification. However, integrating patient-specific attributes, including age, body mass index, and lifestyle factors, with radiomics and raw imaging data remains a key challenge for personalized diagnosis. We propose a novel multi-modal framework, Statistically Coherent Network (SCN), which jointly models imaging, radiomic, and patient metadata through a structured multi-space latent representation. SCN encourages distributional coherence across subpopulations using a statistics-based loss combined with triplet loss, aligning feature distributions among clinically similar cohorts. Across multiple clinically diverse tasks, SCN consistently outperforms conventional single-space and multi-modal baselines.
 

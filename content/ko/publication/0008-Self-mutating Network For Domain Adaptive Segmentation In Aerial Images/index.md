@@ -19,7 +19,7 @@ author_notes:
 
 # date format: '2013-07-01T00:00:00Z'
 date: '2021-10-17'
-doi: 'https://openaccess.thecvf.com/content/ICCV2021/html/Lee_Self-Mutating_Network_for_Domain_Adaptive_Segmentation_in_Aerial_Images_ICCV_2021_paper.html'
+doi: https://doi.org/10.1109/ICCV48922.2021.00698
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2021-10-17'
@@ -39,6 +39,9 @@ highlight: true
 # Publication name and optional abbreviated publication name.
 publication: International Conference on Computer Vision
 publication_short: ICCV2021
+pages: 7048–7057
+metadata_checked: '2026-12-27'
+metadata_source: https://ieeexplore.ieee.org/document/9711030/
 
 abstract: The domain-adaptive semantic segmentation in aerial images by a deep-learning technique remains a challenge owing to the domain gaps caused by a resolution, image sensors, time-zone, the density of buildings, and even building styles of each city. Currently, convolutional neural network (CNN)-based domain adaptation methodologies have been developed to decrease the domain gaps, but, they have shown still poor performance to utilize multiple aerial images in different domains. In this paper, therefore, the CNN-based network denoted as Self-Mutating Network, which changes the values of parameters of convolutional filters itself according to the domain of input image, is proposed. By adopting Parameter Mutation to change the values of parameters and Parameter Fluctuation to randomly convulse the parameters, the network self-changes and fine-tunes the parameters, then achieves better predictions of a domain-adaptive segmentation. Through the ablation study of the Self-Mutating Network, we concluded that the Self-Mutating Network can be utilized in the domain-adaptive semantic segmentation of aerial images in different domains.
 

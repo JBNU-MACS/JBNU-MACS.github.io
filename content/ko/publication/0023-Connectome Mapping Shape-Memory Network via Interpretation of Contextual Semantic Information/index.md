@@ -39,6 +39,9 @@ highlight: true
 # Publication name and optional abbreviated publication name.
 publication: The Thirteenth International Conference on Learning Representations
 publication_short: ICLR2025
+pages: 69747–69775
+metadata_checked: '2026-12-27'
+metadata_source: https://scholar.dgist.ac.kr/handle/20.500.11750/58654
 
 abstract: Contextual semantic information plays a pivotal role in the brain's visual interpretation of the surrounding environment. When processing visual information, electrical signals within synapses facilitate the dynamic activation and deactivation of synaptic connections, guided by the contextual semantic information associated with different objects. In the realm of Artificial Intelligence (AI), neural networks have emerged as powerful tools to emulate complex signaling systems, enabling tasks such as classification and segmentation by understanding visual information. However, conventional neural networks have limitations in simulating the conditional activation and deactivation of synapses, collectively known as the connectome, a comprehensive map of neural connections in the brain. Additionally, the pixel-wise inference mechanism of conventional neural networks failed to account for the explicit utilization of contextual semantic information in the prediction process. To overcome these limitations, we developed a novel neural network, dubbed the Shape Memory Network (SMN), which excels in two key areas (1) faithfully emulating the intricate mechanism of the brain's connectome, and (2) explicitly incorporating contextual semantic information during the inference process. The SMN memorizes the structure suitable for contextual semantic information and leverages this structure at the inference phase. The structural transformation emulates the conditional activation and deactivation of synaptic connections within the connectome. Rigorous experimentation carried out across a range of semantic segmentation benchmarks demonstrated the outstanding performance of the SMN, highlighting its superiority and effectiveness. Furthermore, our pioneering network on connectome emulation reveals the immense potential of the SMN for next-generation neural networks.
 
@@ -61,7 +64,7 @@ url_code: ''
 # url_poster: '{{url_poster}}'
 url_project: ''
 # url_slides: ''
-url_source: 'https://openreview.net/forum?id=PZYr22zFyE&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2025%2FConference%2FAuthors%23your-submissions)'
+url_source: https://proceedings.iclr.cc/paper_files/paper/2025/hash/e839f274b3d3d682a0a82e5129d2cc4a-Abstract-Conference.html
 # url_video: ''
 
 # Featured image

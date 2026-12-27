@@ -29,13 +29,18 @@ publication_types:
   - conference-domestic
 
 # Publication name and optional abbreviated publication name.
-publication: (KCC 2025)
+publication: Korea Computer Congress 2025 Proceedings
 publication_short: KCC2025
+volume: '2025'
+issue: '7'
+pages: 2102–2104
+metadata_checked: '2026-12-27'
+metadata_source: 'https://www.riss.or.kr/search/detail/DetailView.do?control_no=bd65502c1921ab92b7998d826d417196&p_mat_type=1a0202e37d52c72d'
 
 abstract: We present a statistical latent manifold-guided framework for generative super-resolution, designed to improve reconstruction quality and structural consistency under challenging low-resolution conditions. The method incorporates manifold-aware latent constraints to preserve clinically meaningful details while reducing hallucination artifacts. The framework was presented at KCC 2025 poster session by Seo-Yeon Choi as first author, with Kyungsu Lee as corresponding author.
 
 # Summary. An optional shortened abstract.
-summary: ___KCC2025___ <br> _ 2025 (Poster Presentation)_
+summary: ___KCC2025___ <br> _Korea Computer Congress 2025 Proceedings, pp. 2102–2104_
 
 tags: ['AI', 'medical imaging', 'generative super-resolution', 'latent manifold', 'KCC2025']
 

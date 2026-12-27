@@ -23,7 +23,7 @@ author_notes:
 
 # date format: '2013-07-01T00:00:00Z'
 date: '2022-12-08'
-doi: 'https://doi.org/10.1007/978-3-031-26351-4_7'
+doi: https://doi.org/10.1007/978-3-031-26351-4_7
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2022-12-08'
@@ -43,6 +43,12 @@ highlight: true
 # Publication name and optional abbreviated publication name.
 publication: Asian Conference on Computer Vision
 publication_short: ACCV2022
+volume: '13846'
+issue: Part VI
+pages: 101–114
+published_online: '2023-02-26'
+metadata_checked: '2026-12-27'
+metadata_source: https://link.springer.com/chapter/10.1007/978-3-031-26351-4_7
 
 abstract: Magnetic resonance imaging (MRI) has been popularly used to diagnose orthopedic injuries because it offers high spatial resolution in a non-invasive manner. Since the rotator cuff tear (RCT) is a tear of the supraspinatus tendon (ST), a precise comprehension of both is required to diagnose the tear. However, previous deep learning studies have been insufficient in comprehending the correlations between the ST and RCT effectively and accurately. Therefore, in this paper, we propose a new method, substitution learning, wherein an MRI image is used to improve RCT diagnosis based on the knowledge transfer. The substitution learning mainly aims at segmenting RCT from MRI images by using the transferred knowledge while learning the correlations between RCT and ST. In substitution learning, the knowledge of correlations between RCT and ST is acquired by substituting the segmentation target (RCT) with the other target (ST), which has similar properties. To this end, we designed a novel deep learning model based on multi-task learning, which incorporates the newly developed substitution learning, with three parallel pipelines- (1) segmentation of RCT and ST regions, (2) classification of the existence of RCT, and (3) substitution of the ruptured ST regions, which are RCTs, with the recovered ST regions. We validated our developed model through experiments using 889 multi-categorical MRI images. The results exhibit that the proposed deep learning model outperforms other segmentation models to diagnose RCT with 68
 

@@ -42,7 +42,7 @@ publication_short: KOSOMBE2025 Fall
 abstract: Segmentation foundation models such as SAM2 generalize well in natural images, but adapting them to medical imaging remains challenging because of cross-modality gaps and limited annotations. We propose BayesPrompt, a SAM2-based Bayesian Prompt Adaptation framework for few-shot medical segmentation. BayesPrompt combines Bayesian meta-prior adaptation, which regularizes lightweight head updates through source-target posterior alignment, with a probabilistic prompt module that encodes support-set feature statistics and uncertainty into decoder prompts. Experiments on ultrasound and MRI show improvements in few-shot generalization, calibration, and efficiency over existing adaptation baselines.
 
 # Summary. An optional shortened abstract.
-summary: ___KOSOMBE 2025 Fall___ <br> _ 2025  (Poster 247)_
+summary: ___KOSOMBE 2025 Fall___ <br> _The Korean Society of Medical and Biological Engineering 2025 Fall Conference (Poster 244)_
 
 tags: ['AI', 'medical', 'few-shot', 'segmentation', 'SAM2', 'bayesian adaptation']
 

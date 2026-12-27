@@ -1,6 +1,6 @@
 /* Compact publication covers with one consistent reading rhythm. */
 .academic-publications-showcase .academic-featured-papers {
-  position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px;
+  position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 24px;
   overflow: visible; border: 0; border-radius: 0; background: transparent; box-shadow: none;
 }
 .academic-publications-showcase .academic-featured-papers::before {
@@ -49,7 +49,7 @@
 .academic-paper-placeholder > span:first-child { color: #7c8794; font-size: var(--type-label); line-height: 1.5; }
 .academic-paper-placeholder strong { padding-bottom: 2px; color: #344e68; font-size: 30px; line-height: 1.2; font-weight: 500; letter-spacing: -.04em; }
 @media(max-width:900px) {
-  .academic-publications-showcase .academic-featured-papers { gap: 20px; }
+  .academic-publications-showcase .academic-featured-papers { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
   .academic-publications-showcase .academic-featured-paper-image { padding: 10px; }
   .academic-publications-showcase .academic-featured-paper-image:has(.academic-paper-placeholder) { padding: 16px; }
   .academic-paper-placeholder strong { font-size: 24px; }

@@ -17,7 +17,7 @@ author_notes:
 
 # date format: '2013-07-01T00:00:00Z'
 date: '2026-01-30'
-doi: ''
+doi: https://doi.org/10.1145/3772318.3791754
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2026-01-30'
@@ -36,6 +36,10 @@ highlight: true
 # Publication name and optional abbreviated publication name.
 publication: ACM CHI conference on Human Factors in Computing Systems
 publication_short: CHI2026
+article_number: '1545'
+pages: 1–23
+metadata_checked: '2026-12-27'
+metadata_source: https://pure.jbnu.ac.kr/en/publications/human-centered-personalization-in-radiology-ai-evaluating-trust-u/
 
 abstract: Artificial intelligence (AI) supports radiology diagnosis, but differences in hospital equipment and protocols often undermine reliability and patient trust. We introduce a federated learning framework that incorporates personalization and frequency-based feature reconstruction to deliver consistent and interpretable diagnostic outcomes across institutions. Using Fast Fourier Transform (FFT) representations, our approach reduces equipment dependency while offering transparent explanations of diagnostic results. We conducted a multi-level user evaluation involving both clinicians and patients. Clinicians assessed diagnostic accuracy and workflow integration, while patients evaluated interpretability, trust, and reduction of anxiety. Results show that personalized federated learning enhances equity, reliability, and acceptance of AI-assisted diagnosis. This work presents a human-centered design framework that aligns algorithmic advances with the needs of patients and clinicians, moving beyond technical performance toward trustworthy and patient-centered medical AI.
 
@@ -59,7 +63,7 @@ url_code: ''
 # url_poster: '{{url_poster}}'
 # url_project: ''
 # url_slides: ''
-url_source: ''
+url_source: https://dl.acm.org/doi/10.1145/3772318.3791754
 # url_video: ''
 
 # Featured image

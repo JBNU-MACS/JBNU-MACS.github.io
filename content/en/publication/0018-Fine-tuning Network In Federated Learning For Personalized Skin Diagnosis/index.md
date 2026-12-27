@@ -29,7 +29,7 @@ author_notes:
 
 # date format: '2013-07-01T00:00:00Z'
 date: '2023-10-01'
-doi: 'https://doi.org/10.1007/978-3-031-43898-1_37'
+doi: https://doi.org/10.1007/978-3-031-43898-1_37
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2023-10-01'
@@ -49,6 +49,11 @@ highlight: true
 # Publication name and optional abbreviated publication name.
 publication: International Conference on Medical Image Computing and Computer-Assisted Intervention
 publication_short: MICCAI2023
+volume: '14222'
+issue: Part III
+pages: 378–388
+metadata_checked: '2026-12-27'
+metadata_source: https://link.springer.com/chapter/10.1007/978-3-031-43898-1_37
 
 abstract: Federated learning (FL) has emerged as a promising technique in the field of medical diagnosis. By distributing the same task through deep networks on mobile devices, FL has proven effective in diagnosing dermatitis, a common and easily recognizable skin disease. However, in skin disease diagnosis, FL poses challenges related to (1) prioritizing generalization over personalization and (2) limited utilization of mobile devices. Despite its improved comprehensive diagnostic performance, skin disease diagnosis should aim for personalized diagnosis rather than centralized and generalized diagnosis, due to personal diversities and variability, such as skin color, wrinkles, and aging. To this end, we propose a novel deep learning network for personalized diagnosis in an adaptive manner, utilizing personal characteristics in diagnosing dermatitis in a mobile- and FL-based environment. Our framework, dubbed APD-Net, achieves adaptive and personalized diagnosis using a new model design and a genetic algorithm (GA)-based fine-tuning method. APD-Net incorporates a novel architectural design that leverages personalized and centralized parameters, along with a fine-tuning method based on a modified GA to identify personal characteristics. We validated APD-Net on clinical datasets and demonstrated its superior performance, compared with state-of-the-art approaches. Our experimental results showed that APD-Net markedly improved personalized diagnostic accuracy by 9.9% in dermatitis diagnosis, making it a promising tool for clinical practice.
 

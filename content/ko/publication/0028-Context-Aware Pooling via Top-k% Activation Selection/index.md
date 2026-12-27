@@ -37,6 +37,10 @@ highlight: true
 # Publication name and optional abbreviated publication name.
 publication: Annual Conference on Artificial Intelligence and Statistics
 publication_short: AISTATS2026
+volume: '300'
+pages: 3502–3510
+metadata_checked: '2026-12-27'
+metadata_source: https://proceedings.mlr.press/v300/choi26b.html
 
 abstract: Pooling is a fundamental operation in convolutional neural networks (CNN), leading to spatial reduction and hierarchical abstraction. However, conventional pooling methods such as max and average pooling operate locally and often fail to capture semantically meaningful features across the broader context of an image with under- or over-estimation. The inherent limitation hampers performance in vision tasks demanding both precise localization and global interpretation. To alleviate this, we introduce Top-K% Contextual Pooling (TCP), a novel pooling framework designed to retain the most informative activations based on the contextual importance. TCP consists of two variants (1) Sparse Contextual Pooling performs top-k selection within local kernel windows, and (2) Global Contextual Pooling identifies top-k% activations across the entire feature map. Given a kernel size and target output resolution, TCP automatically determines stride values and reconstructs the output through a deterministic process that preserves spatial coherence without additional learnable parameters. We evaluate TCP on a wide range of computer vision tasks including image classification, object detection, object tracking, semantic segmentation, and generation. Experimental results demonstrate consistent improvements in accuracy and robustness in vision tasks. Beyond performance gains, TCP provides a mechanism for interpreting model behavior by revealing how high-activation regions evolve across layers in the CNN pyramid. The hierarchical interpretation supports efficient representation while enabling layer-wise insight into the attention and decision patterns.
 
@@ -62,7 +66,7 @@ url_code: ''
 # url_poster: '{{url_poster}}'
 # url_project: ''
 # url_slides: ''
-url_source: ''
+url_source: https://proceedings.mlr.press/v300/choi26b.html
 # url_video: ''
 
 # Featured image

@@ -6,7 +6,7 @@ title: 'Fully-automatic Deep Learning-based Analysis for Determination of the In
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
 # and it will be replaced with their full name and linked to their profile.
 authors:
-  - Sang-Yeon Lee
+  - Sangyeon Youn
   - Kyungsu Lee
   - Jeehoon Son
   - In-Hwan Yang
@@ -17,8 +17,7 @@ author_notes:
   - 'Equal contribution'
   - 'Equal contribution'
   - ''
-  - ''
-  - ''
+  - 'Corresponding author'
   - 'Corresponding author'
 # {{equal}}
 

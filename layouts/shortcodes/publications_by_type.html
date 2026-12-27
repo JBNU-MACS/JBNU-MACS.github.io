@@ -44,7 +44,13 @@
           {{ $group := . }}{{ $entries := intersect $yearItems .items }}
           {{ if gt (len $entries) 0 }}
             <section class="publications-category" data-category="{{ .kind }}" aria-labelledby="publications-{{ $year }}-{{ .kind }}">
-              <header class="publications-category-head"><div><h3 id="publications-{{ $year }}-{{ .kind }}">{{ .title }}</h3><p>{{ .description }}</p></div><span class="publications-category-count">{{ len $entries }}{{ if $ko }}편{{ else }} {{ if eq (len $entries) 1 }}paper{{ else }}papers{{ end }}{{ end }}</span></header>
+              <header class="publications-category-head">
+                <div>
+                  <h3 id="publications-{{ $year }}-{{ .kind }}">{{ .title }}</h3>
+                  <p>{{ .description }}{{ if eq .kind "journal" }} · <span class="publication-author-legend">* {{ if $ko }}교신저자{{ else }}Corresponding author{{ end }}</span>{{ end }}</p>
+                </div>
+                <span class="publications-category-count">{{ len $entries }}{{ if $ko }}편{{ else }} {{ if eq (len $entries) 1 }}paper{{ else }}papers{{ end }}{{ end }}</span>
+              </header>
               <ol class="publications-list">{{ range $entries }}{{ partial "content/publication_list_entry" (dict "item" . "kind" $group.kind) }}{{ end }}</ol>
             </section>
           {{ end }}

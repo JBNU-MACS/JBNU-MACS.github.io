@@ -3,7 +3,7 @@
 {{ $highlight := $roles.is_kyungsu_main }}
 <li class="publication-entry{{ if $highlight }} publication-entry--lead{{ end }}" data-kind="{{ $kind }}" data-fields="{{ delimit ($item.Params.research_fields | default (slice)) " " }}">
   <h4><a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a></h4>
-  <p class="publication-authors">{{ partial "content/render_publication_authors" (dict "item" $item "link" true "showNotes" false "period" false) }}</p>
+  <p class="publication-authors">{{ partial "content/render_publication_authors" (dict "item" $item "link" true "showCorresponding" (eq $kind "journal")) }}</p>
   <p class="publication-venue">{{ partial "content/publication_reference" (dict "item" $item) }}</p>
   <div class="publication-entry-footer">{{ partial "content/publication_badges" (dict "item" $item "kind" $kind) }}
 
